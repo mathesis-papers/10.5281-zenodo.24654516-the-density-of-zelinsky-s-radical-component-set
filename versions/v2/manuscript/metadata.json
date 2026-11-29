@@ -1,0 +1,15 @@
+{
+  "id": "zelinsky-2026-radical-component-density",
+  "revision": 2,
+  "problem_ids": ["zelinsky-2026-radical-component-density"],
+  "topic": "Natural density of the radical-component set and Zelinsky's Conjectures 10, 12 and 14",
+  "title": "The density of Zelinsky's radical-component set",
+  "creators": [
+    {"name": "Haobo Ma", "affiliation": "ChronoAI Pte Ltd, Singapore"},
+    {"name": "Wenlin Zhang", "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"}
+  ],
+  "abstract": "We answer Joshua Zelinsky's question in arXiv:2005.12115v5, Section 3, p. 9: his radical-component set B has counting function (1 - log 2)x + O(x/log x), not density zero, by comparison with Dickman's largest-prime-factor cutoff. The comparison holds with any fixed positive multiplier in the radical bound. Erdős's sparsity bound then gives the three zero relative densities in Conjectures 10, 12 and 14 (pp. 9–10). The companion condition that at least one component meets the bound has density one.",
+  "summary": "The Lean declarations give the limiting density and relative densities at natural endpoints. Written proofs give a quantitative symmetric-difference bound, the counting error term, the relative-density rate, and the companion density-one result at real endpoints.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/415b701de688bfbb9542c8583b0b16be1608eea8/D5/S3/Arith/Abundancy/ZelinskyRadicalComponentDensity.lean"
+}

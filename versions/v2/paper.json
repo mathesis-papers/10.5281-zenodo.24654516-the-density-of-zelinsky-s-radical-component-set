@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 62782,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "5fe8ad9d9fc1b70957a9e72b36ce064489cff799c70a58cc753876ac2f1d14aa",
+      "sha256": "5fe8ad9d9fc1b70957a9e72b36ce064489cff799c70a58cc753876ac2f1d14aa"
+    },
+    "source": {
+      "bytes": 6806,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "b4607ef46a04f76df655b730284c305c280cfaa7697c685ccdff149ec9dd9254",
+      "sha256": "b4607ef46a04f76df655b730284c305c280cfaa7697c685ccdff149ec9dd9254"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We answer Joshua Zelinsky's question in arXiv:2005.12115v5, Section 3, p. 9: his radical-component set B has counting function (1 - log 2)x + O(x/log x), not density zero, by comparison with Dickman's largest-prime-factor cutoff. The comparison holds with any fixed positive multiplier in the radical bound. Erdős's sparsity bound then gives the three zero relative densities in Conjectures 10, 12 and 14 (pp. 9–10). The companion condition that at least one component meets the bound has density one.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "415b701de688bfbb9542c8583b0b16be1608eea8",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/415b701de688bfbb9542c8583b0b16be1608eea8/D5/S3/Arith/Abundancy/ZelinskyRadicalComponentDensity.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 62782,
+      "sha256": "5fe8ad9d9fc1b70957a9e72b36ce064489cff799c70a58cc753876ac2f1d14aa",
+      "url": "/api/v1/collected-papers/zelinsky-2026-radical-component-density/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-11-29T22:31:05.264637357Z",
+    "record": "zelinsky-2026-radical-component-density",
+    "repository_name": "zelinsky-2026-radical-component-density",
+    "source": {
+      "bytes": 6806,
+      "sha256": "b4607ef46a04f76df655b730284c305c280cfaa7697c685ccdff149ec9dd9254",
+      "url": "/api/v1/collected-papers/zelinsky-2026-radical-component-density/files/source?version=2"
+    },
+    "title": "The density of Zelinsky's radical-component set",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-11-29T22:31:05.264637357Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "zelinsky-2026-radical-component-density"
+  }
+}

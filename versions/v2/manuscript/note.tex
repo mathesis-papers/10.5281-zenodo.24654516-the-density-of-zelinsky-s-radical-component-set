@@ -1,0 +1,196 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={The density of Zelinsky's radical-component set},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Natural density and primitive non-deficient numbers; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\rad}{\operatorname{rad}}
+\title{The density of Zelinsky's radical-component set}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\\small ChronoAI Pte Ltd, Singapore}
+\date{29 November 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We answer Joshua Zelinsky's question in arXiv:2005.12115v5, \S3, p.~9:
+his radical-component set $B$ has counting function
+$(1-\log 2)x+O(x/\log x)$, not density zero, by comparison with
+Dickman's largest-prime-factor cutoff. The comparison holds with any fixed
+positive multiplier in the radical bound. Erd\H{o}s's sparsity bound then
+gives the three zero relative densities in Conjectures 10, 12 and 14
+(pp.~9--10). The companion condition that at least one component meets
+the bound has density one.
+\end{abstract}
+
+\section{The component condition and the three limits}
+
+Write $p^a\parallel n$ when $p$ is prime and $a\ge1$ is its exact exponent
+in $n$. Let $\rad(n)=\prod_{p\mid n}p$ and let $P(n)$ be the largest prime
+factor of $n\ge2$. For $\lambda>0$, put
+\[
+ B_\lambda=\{n\ge2:p^{a+1}<\lambda\rad(n)\text{ for every }p^a\parallel n\}.
+\]
+Zelinsky's $B$ is $B_2$, up to the convention at $1$. For a set $S$ of
+positive integers, write $S(x)=|\{n\in S:n\le x\}|$. Set $h(n)=\sigma(n)/n$,
+where $\sigma$ is the sum of positive divisors. Let $C$ be the set of $n$
+with $h(n)\ge2$ and $h(d)<2$ for every proper divisor $d$ of $n$. Write
+$C_O$ for its odd members and $C_M$ for its members divisible by no prime
+in $M$.
+
+Zelinsky \cite[\S3, pp.~9--10 of the arXiv version]{zelinsky} asserts that
+$B$ has natural density zero and asks for the asymptotic of $B(x)$.
+Conjectures 10, 12 and 14 have denominator $B(x)$; the argument does not
+settle the quotients with denominators $C(x)$, $C_O(x)$ or $C_M(x)$ in
+Conjectures 11, 13 and 15.
+
+\begin{theorem}\label{thm:main}
+For every fixed $\lambda>0$, put $F=\{n\ge2:P(n)^2<n\}$. Then
+\[
+ (B_\lambda\mathbin{\triangle}F)(x)=O_\lambda(x/\log x),\qquad
+ B_\lambda(x)=(1-\log 2)x+O_\lambda(x/\log x),
+\]
+where $\triangle$ denotes symmetric difference.
+\end{theorem}
+
+\begin{corollary}\label{cor:primitive}
+For every fixed $\lambda>0$ and $S\subseteq C$,
+$(B_\lambda\cap S)(x)/B_\lambda(x)=o(1/(\log x)^2)$.
+At $\lambda=2$ this proves Conjectures 10 ($S=C$), 12 ($S=C_O$) and
+14 ($S=C_M$, for every nonempty finite set $M$ of primes).
+\end{corollary}
+
+\section{Counting the denominator}
+The density of the largest-prime-factor cutoff $P(n)<\sqrt n$ is the
+$1-\log 2$ case of Dickman's law \cite[p.~1, equations (1)--(3)]{kingman}.
+We include the elementary calculation and show how the radical bound
+reduces to this cutoff.
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+An integer $n\ge2$ outside $F$ has a unique representation $n=pm$
+with $p$ prime and $1\le m\le p$: $p=P(n)$, and conversely each such pair
+gives an integer outside $F$. Thus
+\[
+ \lfloor x\rfloor-1-F(x)=
+ \sum_{p\le\sqrt{x}}p+\sum_{\sqrt{x}<p\le x}\left\lfloor\frac{x}{p}\right\rfloor.
+\]
+Mertens' estimate \cite{mertens} is
+$\sum_{p\le y}1/p=\log\log y+b+O(1/\log y)$.
+The reciprocal sum on $(y/2,y]$ is therefore $O(1/\log y)$,
+and the number of primes on that interval is $O(y/\log y)$.
+Summing over successive halvings down to $\sqrt y$, and counting smaller
+primes trivially, gives $\pi(y)=O(y/\log y)$. The first sum above is at most
+$\sqrt{x}\,\pi(\sqrt{x})=O(x/\log x)$, and removing the floors in the
+second costs at most $\pi(x)=O(x/\log x)$. The reciprocal-prime sum
+over $\sqrt{x}<p\le x$ is $\log 2+O(1/\log x)$. This gives
+$F(x)=(1-\log 2)x+O(x/\log x)$.
+
+Write $n=s^2u$ with $u$ squarefree, so $\rad(n)\ge n/s^2$.
+For $p^a\parallel n$, we have $p^{a-1}\mid s^2$, and hence
+$p^{a+1}\le P(n)^2 s^2$. If $n\in F\setminus B_\lambda$, a component
+fails the strict bound, so $P(n)^2\ge\lambda n/s^4$ and $P(n)^2<n$.
+If $n\in B_\lambda\setminus F$, then $n\le P(n)^2<\lambda n$ by
+applying the component bound to $P(n)$. Thus for any mismatch,
+\[
+ \min(1,\lambda)n/s^4\le P(n)^2\le\max(1,\lambda)n.
+\]
+Count these mismatches in $(y/2,y]$. Those with $s>y^{1/10}$ number
+$O(y^{9/10})$, by summing $y/s^2$. For each $s\le y^{1/10}$, write
+$n=pm$ with $p=P(n)$. The prime lies in
+\[
+ L=\sqrt{\min(1,\lambda)y/2}/s^2\ \le\ p\ \le\
+ U=\sqrt{\max(1,\lambda)y}.
+\]
+For sufficiently large $y$ depending on $\lambda$, $L>s$ and
+$\log L\gg\log y$. Since $p>s$, the factor $s^2$ divides $m$.
+For each $p$ there are at most $y/(ps^2)$ choices of $m$. Mertens'
+estimate, including a possible term $1/L$ at the lower endpoint,
+gives
+\[
+ \sum_{L\le p\le U}\frac1p
+ =\log\left(\frac{\log U}{\log L}\right)+O(1/\log y)
+ \ll_\lambda \frac{1+\log s}{\log y},
+\]
+using $\log U-\log L=2\log s+O_\lambda(1)$. The sum of
+$(1+\log s)/s^2$ over positive integers $s$ converges, so the count
+in $(y/2,y]$ is $O_\lambda(y/\log y)$. Sum over $y=x/2^j$ with
+$y\ge\sqrt{x}$, using $\log y\ge(\log x)/2$. The remaining integers
+number at most $\sqrt{x}$. This proves the symmetric-difference bound.
+\end{proof}
+
+\section{Sparsity of the numerators}
+\begin{proof}[Proof of Corollary~\ref{cor:primitive}]
+Erd\H{o}s \cite[pp.~278--282]{erdos} uses $\sigma(n)\ge 2n$ in his
+definition of abundance, so his primitive abundant numbers are precisely
+the members of $C$. His bound $C(x)=o(x/(\log x)^2)$ controls every
+numerator, and Theorem~\ref{thm:main} gives a denominator asymptotic to
+$(1-\log 2)x>0$.
+\end{proof}
+
+\section{The companion condition}
+Zelinsky's set $A$ tests for at least one component rather than every
+component. The density-one statement on p.~9 extends to any fixed
+positive multiplier.
+
+\begin{corollary}\label{cor:A}
+For every fixed $\lambda>0$, the set
+$A_\lambda=\{n\ge2:p^{a+1}<\lambda\rad(n)\text{ for some }p^a\parallel n\}$
+has natural density one.
+\end{corollary}
+\begin{proof}
+Fix an integer $T\ge2$. If $n=s^2u$ as above with $s\le T$ and $n$
+has a prime divisor $p\le T$, then $p^{a+1}\le p^2s^2\le T^4$ and
+$\rad(n)\ge n/T^2$. Thus $n\in A_\lambda$ for $n>T^6/\lambda$.
+The upper density of integers with $s>T$ is at most
+$\sum_{s>T}s^{-2}\le1/T$. The integers with no prime divisor at most
+$T$ have density $\prod_{p\le T}(1-1/p)$ by counting residue classes
+modulo the product of those primes. This product tends to zero by
+Mertens' estimate. Let $T\to\infty$.
+\end{proof}
+
+\section*{Formal statements}
+In \href{https://github.com/the-omega-institute/trureturing/blob/415b701de688bfbb9542c8583b0b16be1608eea8/D5/S3/Arith/Abundancy/ZelinskyRadicalComponentDensity.lean}{\texttt{ZelinskyRadicalComponentDensity.lean}},
+\texttt{result} proves $B_\lambda(X)/X\to1-\log 2$ for every real $\lambda>0$.
+In \href{https://github.com/the-omega-institute/trureturing/blob/415b701de688bfbb9542c8583b0b16be1608eea8/D5/S3/Arith/Abundancy/ZelinskyRadicalComponentConjectures.lean}{\texttt{ZelinskyRadicalComponentConjectures.lean}},
+\texttt{primitive\_density\_zero} proves the limit for $C(x)/x$,
+\texttt{subset\_relative\_density\_zero} proves the limit for
+$S\subseteq C$ and $\lambda>0$, and \texttt{result} proves the three
+specializations. These declarations count through natural endpoints $X$.
+The two error estimates of Theorem~\ref{thm:main}, the rate in
+Corollary~\ref{cor:primitive}, and Corollary~\ref{cor:A} are written
+proofs for real counting endpoints. The accompanying checker examines the
+finite conditions separately for integers $2\le n\le10{,}000$.
+
+\begin{thebibliography}{9}
+\bibitem{erdos} P. Erd\H{o}s, \emph{On the Density of the Abundant Numbers},
+J. London Math. Soc. \textbf{9} (1934), 278--282.
+\href{https://doi.org/10.1112/jlms/s1-9.4.278}{doi:10.1112/jlms/s1-9.4.278}.
+\bibitem{kingman} J. F. C. Kingman, \emph{The Poisson--Dirichlet distribution
+and the frequency of large prime divisors}, Isaac Newton Institute preprint
+NI04019 (2004). \href{https://api.newton.ac.uk/website/v0/events/preprints/NI04019}{Preprint}.
+\bibitem{mertens} F. Mertens, \emph{Ein Beitrag zur analytischen Zahlentheorie},
+J. Reine Angew. Math. \textbf{78} (1874), 46--62.
+\href{https://doi.org/10.1515/crll.1874.78.46}{doi:10.1515/crll.1874.78.46}.
+\bibitem{zelinsky} J. Zelinsky, \emph{Must a Primitive Non-Deficient Number
+Always Have a Small Component?}, J. Integer Seq. \textbf{29} (2026), Article 26.4.3.
+\href{https://arxiv.org/abs/2005.12115v5}{arXiv:2005.12115v5}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}

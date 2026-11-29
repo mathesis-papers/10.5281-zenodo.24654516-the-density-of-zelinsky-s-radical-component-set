@@ -1,9 +1,26 @@
-# Mathesis paper template
+# The density of Zelinsky's radical-component set
 
-One repository for one exact Mathesis paper version. This template has no selected paper and no example books.
+**Authors:** Haobo Ma, Wenlin Zhang
 
-Authors can start from the [Mathesis LaTeX manuscript template](docs/layer-mathesis/MANUSCRIPT.md) for papers and short notes. Our own short notes use it as their default reference; sections and length follow the mathematical argument.
+We answer Joshua Zelinsky's question in arXiv:2005.12115v5, Section 3, p. 9: his radical-component set B has counting function (1 - log 2)x + O(x/log x), not density zero, by comparison with Dickman's largest-prime-factor cutoff. The comparison holds with any fixed positive multiplier in the radical bound. Erdős's sparsity bound then gives the three zero relative densities in Conjectures 10, 12 and 14 (pp. 9–10). The companion condition that at least one component meets the bound has density one.
 
-The upstream books template supplies the machinery; the Mathesis layer supplies the publisher adapter and the [enforced four-zone layout](docs/layer-mathesis/LAYOUT.md).
+- PDF: [frozen public file](paper.pdf)
+- License: CC-BY-4.0
+- Version: 2
+- Mathesis record: [zelinsky-2026-radical-component-density](https://mathesis-omega-research.apps.chrono-ai.fun/papers/zelinsky-2026-radical-component-density?version=2)
 
-Use [the publisher pipeline](docs/layer-mathesis/PIPELINE.md) to import a public projection with `bash docs/layer-mathesis/mathesis fill`. It creates the paper record, one bilingual content skeleton and a generated paper README. Upgrade with `tbook template update`; keep preparation run records outside the repository.
+## How to cite
+
+Haobo Ma, Wenlin Zhang (2026). The density of Zelinsky's radical-component set. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/zelinsky-2026-radical-component-density?version=2
+
+## Statement progress
+
+| Statement | Formalization status | Source | Verification basis |
+|---|---|---|---|
+| Theorem (s1) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/415b701de688bfbb9542c8583b0b16be1608eea8/D5/S3/Arith/Abundancy/ZelinskyRadicalComponentDensity.lean) | No public receipt |
+| Corollary (s2) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/415b701de688bfbb9542c8583b0b16be1608eea8/D5/S3/Arith/Abundancy/ZelinskyRadicalComponentDensity.lean) | No public receipt |
+| Corollary (s3) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/415b701de688bfbb9542c8583b0b16be1608eea8/D5/S3/Arith/Abundancy/ZelinskyRadicalComponentDensity.lean) | No public receipt |
+
+## Contributions
+
+Original authors are listed above. Formalization contributors and attribution are retained in `formalization/nodes.json`; repository pull requests do not confer verification or credit. Submit formalization attempts through the Mathesis attempt path described in [CONTRIBUTING.md](CONTRIBUTING.md).

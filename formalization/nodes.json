@@ -1,0 +1,121 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:zelinsky-2026-radical-component-density:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "415b701de688bfbb9542c8583b0b16be1608eea8",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/415b701de688bfbb9542c8583b0b16be1608eea8/D5/S3/Arith/Abundancy/ZelinskyRadicalComponentDensity.lean"
+      },
+      "lineage": "collected:zelinsky-2026-radical-component-density:s1",
+      "macros": {
+        "\\rad": "\\operatorname{rad}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "zelinsky-2026-radical-component-density",
+      "scope": "in_scope",
+      "statement": "For every fixed $\\lambda>0$, put $F=\\{n\\ge2:P(n)^2<n\\}$. Then\n\\[\n (B_\\lambda\\mathbin{\\triangle}F)(x)=O_\\lambda(x/\\log x),\\qquad\n B_\\lambda(x)=(1-\\log 2)x+O_\\lambda(x/\\log x),\n\\]\nwhere $\\triangle$ denotes symmetric difference.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "The density of Zelinsky's radical-component set",
+      "toolchain": null,
+      "version": 2,
+      "work": "zelinsky-2026-radical-component-density"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:zelinsky-2026-radical-component-density:2:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "415b701de688bfbb9542c8583b0b16be1608eea8",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/415b701de688bfbb9542c8583b0b16be1608eea8/D5/S3/Arith/Abundancy/ZelinskyRadicalComponentDensity.lean"
+      },
+      "lineage": "collected:zelinsky-2026-radical-component-density:s2",
+      "macros": {
+        "\\rad": "\\operatorname{rad}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "zelinsky-2026-radical-component-density",
+      "scope": "in_scope",
+      "statement": "For every fixed $\\lambda>0$ and $S\\subseteq C$,\n$(B_\\lambda\\cap S)(x)/B_\\lambda(x)=o(1/(\\log x)^2)$.\nAt $\\lambda=2$ this proves Conjectures 10 ($S=C$), 12 ($S=C_O$) and\n14 ($S=C_M$, for every nonempty finite set $M$ of primes).",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "The density of Zelinsky's radical-component set",
+      "toolchain": null,
+      "version": 2,
+      "work": "zelinsky-2026-radical-component-density"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:zelinsky-2026-radical-component-density:2:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "415b701de688bfbb9542c8583b0b16be1608eea8",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/415b701de688bfbb9542c8583b0b16be1608eea8/D5/S3/Arith/Abundancy/ZelinskyRadicalComponentDensity.lean"
+      },
+      "lineage": "collected:zelinsky-2026-radical-component-density:s3",
+      "macros": {
+        "\\rad": "\\operatorname{rad}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "zelinsky-2026-radical-component-density",
+      "scope": "in_scope",
+      "statement": "For every fixed $\\lambda>0$, the set\n$A_\\lambda=\\{n\\ge2:p^{a+1}<\\lambda\\rad(n)\\text{ for some }p^a\\parallel n\\}$\nhas natural density one.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "The density of Zelinsky's radical-component set",
+      "toolchain": null,
+      "version": 2,
+      "work": "zelinsky-2026-radical-component-density"
+    }
+  ]
+}
