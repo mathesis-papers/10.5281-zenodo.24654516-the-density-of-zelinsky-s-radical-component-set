@@ -5,13 +5,15 @@
 We answer Joshua Zelinsky's question in arXiv:2005.12115v5, Section 3, p. 9: his radical-component set B has counting function (1 - log 2)x + O(x/log x), not density zero, by comparison with Dickman's largest-prime-factor cutoff. The comparison holds with any fixed positive multiplier in the radical bound. Erdős's sparsity bound then gives the three zero relative densities in Conjectures 10, 12 and 14 (pp. 9–10). The companion condition that at least one component meets the bound has density one.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.24654517](https://doi.org/10.5281/zenodo.24654517)
+- Concept DOI: [https://doi.org/10.5281/zenodo.24654516](https://doi.org/10.5281/zenodo.24654516)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [zelinsky-2026-radical-component-density](https://mathesis-omega-research.apps.chrono-ai.fun/papers/zelinsky-2026-radical-component-density?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). The density of Zelinsky's radical-component set. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/zelinsky-2026-radical-component-density?version=2
+Haobo Ma, Wenlin Zhang (2026). The density of Zelinsky's radical-component set. Mathesis, version 2. https://doi.org/10.5281/zenodo.24654517
 
 ## Statement progress
 
